@@ -422,6 +422,13 @@ code {
   margin-bottom: 10px;
 }
 
+.item-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 .item-title {
   font-size: 1.02rem;
   font-weight: 600;
